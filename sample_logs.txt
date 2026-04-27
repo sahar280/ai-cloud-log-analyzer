@@ -1,0 +1,3 @@
+ERROR: nova service down
+ERROR: disk full on controller
+WARNING: rabbitmq connection unstable
